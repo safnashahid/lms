@@ -1,0 +1,21 @@
+### Trainer register
+POST http://127.0.0.1:8000/api/accounts/register/trainer/
+Content-Type: application/json
+
+{
+  "username": "trainer1",
+  "email": "trainer1@example.com",
+  "password": "Test@12345",
+  "first_name": "Anu",
+  "phone": "9876543210"
+}
+
+### Student register
+POST http://127.0.0.1:8000/api/accounts/register/student/
+Content-Type: application/json
+
+{
+  "username": "student2",
+  "email": "student2@example.com",
+  "password": "Test@12345"
+}
